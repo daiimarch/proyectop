@@ -1,0 +1,78 @@
+# Galería Saludable
+
+### Desarrollado por:
+**Daila Priscilla Marchena Rodríguez**  
+Proyecto de la Especialidad de Desarrollo Web — 2025
+
+
+## Descripción general
+
+**Galería Saludable** es una página web creada con el objetivo de promover una alimentación equilibrada, natural y accesible.  
+El sitio presenta diferentes platos que son saludables divididas por categorías, cada una con sus imágenes, ingredientes y una breve receta para preparar los platillos.  
+
+
+
+
+## Objetivos del proyecto
+
+- Promover la alimentación saludable a través de un sitio web atractivo y fácil de usar.  
+- Aplicar los conocimientos adquiridos sobre HTML, CSS y JavaScript.  
+- Organizar los platillos en distintas categorías.  
+- Agregar funciones interactivas como buscadores, botones, animaciones y un formulario de contacto.  
+
+
+
+## Funcionalidades del sitio
+
+- **Buscador de categorías:** Se escribe una de las categorías como "desayunos" y eso los envía a la página donde aparecen los platillos para la categoría, en este caso, "desayunos"  
+- **Catálogo de recetas:** cada categoría muestra sus platillos con una imagen, los ingredientes y un botón que despliega una receta corta.  
+- **Encabezado con imagen:** incluye una imagen de fondo con texto centrado mostrando que es una galería y con el título de "Equilibrio saludable."
+- **Formulario de contacto:** al final de la página hay un formulario donde los usuarios pueden escribir su nombre, correo y mensaje.  
+- **Diseño adaptable:** el sitio se adapta correctamente a pantallas de distintos tamaños.  
+
+Hice un buscador pero también tiene una lista desplegable que se puede ordenar de la a-z y de la z-a. Todo esto lo hice usando tanto HTML COMO JS Y CSS.
+
+## Lenguajes y herramientas utilizadas
+
+- **HTML5** para la estructura del sitio.  
+- **CSS3** para los estilos, colores y animaciones.  
+- **JavaScript** para las funciones interactivas como el buscador y los botones.  
+
+
+## Diseño visual
+
+El sitio usa una paleta de colores cálidos y naturales:  
+- Beige  
+- Marrón claro  
+- Marrón oscuro  
+- Blanco cálido  
+
+Elegí colores claros y cálidos porque quería que se sienta como una página agradable, se ven bonitos y además combinan muy bien con el tema de la gastronomía.
+
+## Formulario de contacto
+
+El formulario se encuentra en el pie de página (footer) y permite escribir nombre, correo y mensaje.  
+Después de que se llena el formulario, se despliega una ventana para indicar que ya se envió.
+
+
+## Estructura de navegación
+
+El sitio permite navegar fácilmente entre las secciones:
+- Un buscador principal que redirige a cada categoría.  
+- Botones para volver al inicio en todas las páginas.  
+- Footer con las secciones de contacto y “Acerca de”.
+
+
+## Conclusión y aprendizajes
+
+Durante el desarrollo de **Galería Saludable** puse en práctica lo que sé y entiendo de HTML, CSS y JavaScript.  
+Aprendí nuevas cosas para poder agregarlas a la página, como el encabezado con el texto encima y las animaciones pequeñas cuando el cursor toca una de las secciones de la página. 
+
+Me gustó el resultado, tanto el diseño como la estructura que tiene y creo que seguiré haciendo diseños así, me gusta.
+
+
+## Créditos
+
+Desarrollado por **Daila Priscilla Marchena Rodríguez**  
+Costa Rica — 2025  
+Proyecto académico: *Galería Saludable: Equilibrio Saludable*

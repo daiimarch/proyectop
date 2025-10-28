@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <link rel="stylesheet" href="style.css" />
+    <title>Galería Saludable</title>
+</head>
+
+<body>
+  <header>
+    
+     <h3>Galería de platillos Saludables:</h3>
+     <p>Equilibrio Saludable</p>
+</header>
+<section class="catalogo">
+
+<h2>¡Bienvenido a nuestra Galería!</h2>
+<p id="saludo">Se presentan opciones para cada hora de comida que sean saludables para todos. El propósito de la página es informar a las personas sobre las 
+    soluciones que tienen para su alimentación manteniendo un equilibrio entre lo saludable y una comida que se disfrute.
+</p>
+<button id="btn-cambiar">Información</button>
+</section>
+ 
+<section id="catalogo">
+  <h2>Buscador de categorías</h2>
+  <p>Escribe o selecciona una categoría:</p>
+
+  <div class="buscador-container">
+    <input 
+      type="text" 
+      id="buscador" 
+      placeholder="Buscar categoría..." 
+      aria-label="Buscar categoría">
+    <button id="btn-buscar">Buscar</button>
+    <button id="btn-ordenar">Ordenar A-Z</button>
+  </div>
+
+  <ul id="lista-categorias" class="oculto">
+    <li data-url="desayunos.html">Desayunos</li>
+    <li data-url="almuerzos.html">Almuerzos</li>
+    <li data-url="cenas.html">Cenas</li>
+    <li data-url="bebidas.html">Bebidas</li>
+  </ul>
+</section>
+
+
+<section id="catalogo">
+<h2>Horarios recomendados para las comidas</h2>
+<p>Desayunos: entre 6:00 a.m a 8:00 a.m</p>
+<p>Merienda en la mañana: entre 9:30 a.m a 11:00 a.m</p>
+<p>Almuerzo: entre 12:00 p.m a 2:00 p.m</p>
+<p>Merienda en la tarde: entre 3:30 p.m a 5:00 p.m</p>
+<p>Cena: entre 6:00 p.m a 8:00 p.m</p>
+<p>Merienda nocturna (Opcional): 8:30 p.m a 9:30 p.m</p>
+</section>
+
+<section id="catalogo">
+<h2>¿Por qué es importante cuidar nuestra alimentación?</h2>
+<p>Todos debemos de cuidar lo que comemos por el bien de nuestra salud. Al tener una alimentación adecuada gozamos de vitaminas y somos menos
+    propensos a enfermarnos seguidamente, fortalecemos nuestro cuerpo y sumado con la actividad física podemos ser personas saludables tanto mental como fisicamente. Cuidarnos nos trae beneficios
+    y gracias a esos beneficios podemos vivir mucho tiempo. 
+</p>
+<h2>¿En qué influye la alimentación con nuestra salud?</h2>
+<p>Por medio de los alimentos es que recibimos los nutrientes necesarios para nuestro cuerpo. De nuestra alimentación provienen elementos necesarios para un buen desarrollo en caso de las personas
+    como niños o adolescentes y en los adultos como un seguimiento para mantener una buena salud.
+</p>
+</section>
+
+
+<footer class="footer">
+  <div class="footer-contenido">
+
+    <div class="footer-seccion">
+      <h3>Contacto</h3>
+      <form id="form-contacto" class="form-contacto">
+        <input type="text" id="nombre" name="nombre" placeholder="Tu nombre..." required>
+        <input type="email" id="email" name="email" placeholder="Tu correo electrónico..." required>
+        <textarea id="mensaje" name="mensaje" rows="3" placeholder="Escribí tu mensaje..." required></textarea>
+        <button type="submit" class="btn-enviar">Enviar</button>
+      </form>
+    </div>
+
+    <div class="footer-seccion">
+      <h3>Acerca de</h3>
+      <p>
+        <strong>Galería Saludable</strong> es un espacio creado para inspirarte a mantener una alimentación equilibrada, 
+        con buen sabor y natural. Aquí encontrarás platillos pensados para el bienestar y la felicidad de todos 🌿
+      </p>
+    </div>
+
+  </div>
+
+  <p class="copyright">© 2025 Daila Priscilla Marchena Rodríguez — Galería Saludable</p>
+</footer>
+
+ <script src="script.js"></script>
+</body>
+</html>
